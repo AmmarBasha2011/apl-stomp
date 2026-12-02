@@ -1,0 +1,18 @@
+{
+  "name": "stomp",
+  "version": "1.0.0",
+  "title": "مكتبة stomp للغة APL",
+  "description": "بروتوكول STOMP. كلمات عربية للغة APL تلف حزمة stomp.",
+  "entry": "stomp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stomp.py"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stomp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stomp"
+}
